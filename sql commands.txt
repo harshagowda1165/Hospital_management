@@ -1,0 +1,10 @@
+CREATE DATABASE hospital2;
+USE hospital2;
+
+CREATE TABLE doctor (did int, dname varchar(25), age int, gender varchar(25));
+CREATE TABLE patient (pid int, pname varchar(25), age int, gender varchar(25));
+CREATE TABLE staff (eid int, ename varchar(25), age int, gender varchar(25));
+
+
+INSERT INTO doctor VALUES (202, 'dr.patel', 45, 'm');
+INSERT INTO patient VALUES (1, 'sahil kumar', 25, 'm');
